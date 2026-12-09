@@ -7,17 +7,61 @@
     bottom:0;
     background-color: rgb(255, 85, 0);
 }
+.backfirst,.backfirst1,.backfirst2,.backfirst3,.backfirst4{
+    height: 13vh;
+    width: 70vw;
+    line-height: 1;
+    text-align: center;
+    position: relative;
+    color: aliceblue;
+    z-index:0;
+    font-size: 20vh;
+    font-family: league;
+}
+.backfirst{
+    top:0;
+    opacity: 0.3;
+    left:0;
+    right:0;
+}
+.backfirst1{
+    top:20;
+    opacity: 0.3;
+    left:0;
+    right:0;
+}
+.backfirst2{
+    top:40;
+    opacity: 0.3;
+    left:0;
+    right:0;
+}
+.backfirst3{
+    top:60;
+    animation: backfirst3 1.2s both;
+    left:0;
+    right:0;
+}
+@keyframes backfirst3 {
+    from{opacity: 0.3;}
+    25%{opacity: 0.8;}
+    50%{opacity: 0.3;}
+    75%{opacity: 0.8;}
+    to{opacity: 0.3;}
+}
+.backfirst4{
+    top:80;
+    opacity: 0.3;
+    left:-8vw;
+}
 .about{
     height: 1000vh;
     width:100vw;
 }
-.firstbox{
+.hititlhidden{
     position: fixed;
-    top:82vh;
-    height: 40vh;
-    width: 100vw;
-    background-color: rgb(255, 85, 0);
-    z-index: 10;
+    top:70vh;
+    opacity: 0.0;
 }
 .image,.fadeImage,.whitefilter,.filterappearence{
     position: fixed;
@@ -30,7 +74,8 @@
 .firstimage{
     position: fixed;
     top:-10vh;
-    animation: firstimg 2s both;
+    animation: firstimg 1.5s 0.5s both;
+    z-index: 1;
 }
 @keyframes firstimg {
     from{transform: scale(0.4,0.4); opacity: 0.0;top:20vh;left: 30vw;}
@@ -56,9 +101,13 @@
     width: 100vw;
     position: absolute;
     top:10vh;
-    left: 0vw;
-    right: 0vw;
+    left: -0.4vw;
     z-index: 1;
+    border-right: 0.5vw solid  rgb(255, 255, 255);
+    border-left: 0.5vw solid  rgb(255, 255, 255);
+    border-bottom: 0.5vw solid  rgb(255, 255, 255);
+    border-top: 8vw solid  rgb(255, 255, 255);
+    border-top: 2vw solid  rgb(0, 0, 0);
 }
 .imageA{
     animation: disappeare 20s infinite;
@@ -108,16 +157,14 @@
     left: 0vw;
     right: 0vw;
     z-index: 3;
-    animation: titl 2.5s backwards;
+    animation: titl  0.5s  backwards;
     font-weight: bold;
     font-size: 6vh;
     overflow: hidden;
     top:65vh;
     color: rgb(255, 255, 255);
-    text-shadow: 0.05em 0.05em 0 #F50; 
-    font-style: 100%;
+    text-shadow: 0.05em 0.05em 0 rgb(255, 0, 0); 
 }
-
 .h2move,.h2wait{
     font-family: 'Zen Maru Gothic' , sans-serif;
     font-size: 4vh;
@@ -235,9 +282,9 @@
 }
 
 @keyframes titl {
-    from{top: 100vh; color: rgb(255, 255, 255);text-shadow: 0.05em 0.05em 0 rgb(255, 0, 0); font-style: 0%;}
-    40%{top: 75vh; color: rgb(255, 255, 255);text-shadow: 0.05em 0.05em 0 rgb(255, 0, 0); font-style: 100%;}
-    to{top: 75vh; color: rgb(255, 255, 255);text-shadow: 0.05em 0.05em 0 rgb(255, 0, 0); font-style: 100%;}
+    from{top: 70vh; color: rgba(255, 255, 255, 0);text-shadow: 0.05em 0.05em 0 rgba(0, 0, 0, 0); font-style: 0%;}
+    40%{top: 65vh; color: rgba(255, 255, 255, 0);text-shadow: 0.05em 0.05em 0 rgba(255, 0, 0, 0); font-style: 100%;}
+    to{top: 65vh; color: rgb(255, 255, 255);text-shadow: 0.05em 0.05em 0 rgb(255, 0, 0); font-style: 100%;}
 }
 
 @keyframes subtitl{

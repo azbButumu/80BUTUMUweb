@@ -30,26 +30,28 @@ var id= setTimeout(()=>{
   const {ref:refre ,inView:inViewre} = useInView({
       rootMargin:'-65% 0px 0% 0px',
   });
-  console.log(inView);
   return (
     <>
     <motion.div 
       className={first? 'about':'aboutfirst'}
       initial={!first&&{clipPath: 'inset(-10% 100% 0 0)'}}
       animate={!first&&{clipPath: 'inset(-10% 0% 0 0)'}}
-      transition={!first&&{duration: 0.5,delay: 0.3,ease: 'easeOut'}}
+      transition={!first&&{duration: 0.5,ease: 'easeOut'}}
       style={!first&&{top: '-10vh'}}
       >
-      <div className={inViewre ? first?'image':'firstimage':'fadeImage' }>
-           <img alt="画像" src = "image1.jpeg" className='imageA'></img>
-           <img alt="仮画像" src = "IMG_2014.jpeg" className='imageB'></img>
-           <img alt="画像" src = "image1.jpeg" className='imageC'></img>
-           <img alt="仮画像" src = "IMG_2014.jpeg" className='imageD'></img>
-           <div className={inViewre ? '':'whitefilter'} ></div>
-          </div>
-          {!first &&<h1 className='abouttitl'>ABOUT</h1>}
-          <h1 ref={refre} className='h1titl'>物理部無線班</h1>
-          {!first2 && <div className='firstbox'></div>}
+       <div className={inViewre ? (first? 'image':'firstimage'):'fadeImage'}>
+            <img alt="画像" src = "image1.jpeg" className='imageA'></img>
+            <img alt="仮画像" src = "IMG_2014.jpeg" className='imageB'></img>
+            <img alt="画像" src = "image1.jpeg" className='imageC'></img>
+            <img alt="仮画像" src = "IMG_2014.jpeg" className='imageD'></img>
+               <div className={inViewre ? '':'whitefilter'} ></div>
+                  </div>
+                  {!first && <h1 className='backfirst'>HOME</h1>}
+                  {!first && <h1 className='backfirst1'>ROOM1</h1>}
+                  {!first && <h1 className='backfirst2'>ROOM2</h1>}
+                  {!first && <h1 className='backfirst3'>ABOUT</h1>}
+                  {!first && <h1 className='backfirst4'>PRODUCT</h1>}
+          <h1 ref={refre} className={first? 'h1titl':'hititlhidden'}>物理部無線班</h1>
            <h2 className={inView ? 'h2move':'h2wait' }>物理部無線班とは</h2>{inView&&<div className={inView ? 'backh2move':'backh2' }></div>}
            <div ref={ref} className={inView ? 'text1appeare':'text1' }>
            {inView && (<>
@@ -75,11 +77,11 @@ var id= setTimeout(()=>{
            >
           <SplideSlide>
             <img src = "IMG_2014.jpeg" className='slider1'></img>
-            <p classname='slidertext'>いちご</p>
+            <p className='slidertext'>いちご</p>
           </SplideSlide>
           <SplideSlide>
             <img src = "IMG_2014.jpeg" className='slider1'></img>
-            <p classname='slidertext'>いよかん</p>
+            <p className='slidertext'>いよかん</p>
           </SplideSlide>
            </Splide>
            </>)}
