@@ -1,4 +1,5 @@
 import './About.css'
+import Aboutrole from  './aboutrole.jsx'
 import '@splidejs/react-splide/css'
 import { useInView } from 'react-intersection-observer';
 import { abouttext } from '../assets/abouttext'
@@ -27,16 +28,18 @@ var id= setTimeout(()=>{
       triggerOnce:true,
       rootMargin:'0% 0px -40% 0px',
   });
+  const {ref:ref4 ,inView:inView4} = useInView({
+      rootMargin:'0% 0px -65% 0px',
+  });
   const {ref:refre ,inView:inViewre} = useInView({
       rootMargin:'-65% 0px 0% 0px',
   });
   return (
-    <>
     <motion.div 
       className={first? 'about':'aboutfirst'}
       initial={!first&&{clipPath: 'inset(-10% 100% 0 0)'}}
       animate={!first&&{clipPath: 'inset(-10% 0% 0 0)'}}
-      transition={!first&&{duration: 0.5,ease: 'easeOut'}}
+      transition={!first&&{duration: 0.5}}
       style={!first&&{top: '-10vh'}}
       >
        <div className={inViewre ? (first? 'image':'firstimage'):'fadeImage'}>
@@ -63,7 +66,7 @@ var id= setTimeout(()=>{
            <img  src = "IMG_2014.jpeg" className='printimage' ></img>
            <img  src = "image1.jpeg" className='printimage1' ></img>
            <img    src = "image1.jpeg" className='printimage2' ></img>
-           <p className='text2' ref={ref3}>{ abouttext.text2 }</p>
+           <p className='text2' ref={ref3}>{inView2 && abouttext.text2 }</p>
            <Splide
               className='slider'
               aria-label="スライダー１"
@@ -83,14 +86,15 @@ var id= setTimeout(()=>{
             <img src = "IMG_2014.jpeg" className='slider1'></img>
             <p className='slidertext'>いよかん</p>
           </SplideSlide>
-           </Splide>
-           </>)}
-           </div>
+          </Splide>
+          </>)}
+          </div>
 
 
-           <h1 className={inView3 ? 'titl2h1':'titl2h1hidden'}>物理部無線班の活動</h1>
-           {inView3 && <p className={inView3 ? 'text7':'text7hidden'}>{abouttext.text7}</p>}
-           </motion.div>
-        </>
+          <h1 className={inView3 ? 'titl2h1':'titl2h1hidden'}>物理部無線班の活動</h1>
+          {inView3 && <p className={inView3 ? 'text7':'text7hidden'} ref={ref4}>{abouttext.text7}</p>}
+          {inView4 && <Aboutrole className="linechart"/>}
+
+          </motion.div>
   )
 }

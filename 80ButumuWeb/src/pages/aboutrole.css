@@ -1,0 +1,94 @@
+.linechart{
+    position: sticky;
+    right:40vw;
+    left:10vw;
+    width:40vw;
+    height: 60vh;
+    top: 35vh;
+    z-index: 2;
+    background-color:rgba(255, 255, 255, 0.671);
+    border-radius: 2vh 2vh 2vh 2vh;
+}
+
+.line{
+    position: relative;
+    right:28.625vw;
+    left: 10.625vw;
+    top: 3vh;
+    width:0.75vw;
+    height: 54vh;
+    background-color: black;
+    z-index: 2;
+}
+
+.pointsummer,.point2,.pointwinter,.point3,.pointspring,.pointjustbefore,.pointgoal{
+    position: relative;
+    right: 27.5vw;
+    left: 9.5vw;
+    width: 3vw;
+    height: 3vw;
+    z-index: 2;
+    border-radius: 1.5vw 1.5vw 1.5vw 1.5vw;
+}
+.pointsummer{
+    top:-52vh;
+    background-color: black;
+}
+.pointsummer1{
+    position: absolute;
+    top:1.5vh;
+    right:26.5vw;
+    left:8.5vw;
+    background-image: radial-gradient(circle, rgb(255, 0, 13),rgb(255, 242, 206));
+    width: 5vw;
+    height: 5vw;
+    z-index: 3;
+    border-radius: 2.5vw 2.5vw 2.5vw 2.5vw;
+    animation: on 1s 0.5s both;
+}
+@keyframes on {
+    from{opacity: 0.0;}
+    to{opacity: 1.0;}
+}
+.point2{
+    background-color: black;
+    top:-40vh;
+}
+.pointwinter{
+    background-color: black;
+    top:-28vh;
+}
+.point3{
+    background-color: black;
+    top:-22vh;
+}
+.pointspring{
+    background-color: black;
+    top:-14vh;
+}
+.pointjustbefore{
+    background-color: black;
+    top:-10vh;
+}
+.pointgoal{
+    top:-8vh;
+    background-color: red;
+}
+
+.line1,.line2{
+    position: fixed;
+    z-index: 1;
+    height: 0.3vh;
+    background-color: black;
+}
+.line1{
+    top:38vh;
+    left:21.5vw;
+    width: 20vw;
+}
+.line2{
+    top:42.15vh;
+    rotate: 30deg;
+    left:39.5vw;
+    width: 30vw;
+}

@@ -25,19 +25,19 @@
     right:0;
 }
 .backfirst1{
-    top:20;
+    top:0;
     opacity: 0.3;
     left:0;
     right:0;
 }
 .backfirst2{
-    top:40;
+    top:0;
     opacity: 0.3;
     left:0;
     right:0;
 }
 .backfirst3{
-    top:60;
+    top:0;
     animation: backfirst3 1.2s both;
     left:0;
     right:0;
@@ -50,13 +50,12 @@
     to{opacity: 0.3;}
 }
 .backfirst4{
-    top:80;
+    top:0;
     opacity: 0.3;
     left:-8vw;
 }
 .about{
-    height: 1000vh;
-    width:100vw;
+    height: 400vh;
 }
 .hititlhidden{
     position: fixed;
@@ -101,13 +100,8 @@
     width: 100vw;
     position: absolute;
     top:10vh;
-    left: -0.4vw;
+    left: 0vw;
     z-index: 1;
-    border-right: 0.5vw solid  rgb(255, 255, 255);
-    border-left: 0.5vw solid  rgb(255, 255, 255);
-    border-bottom: 0.5vw solid  rgb(255, 255, 255);
-    border-top: 8vw solid  rgb(255, 255, 255);
-    border-top: 2vw solid  rgb(0, 0, 0);
 }
 .imageA{
     animation: disappeare 20s infinite;
@@ -214,6 +208,7 @@
     height: 30vh;
     left:15vw;
     top:120vh;
+    animation: subtitl 1s 3s ease-out both;
 }
 .titl2h1hidden,.text7hidden{
     position: relative;
@@ -224,15 +219,16 @@
     text-decoration: underline rgba(255, 239, 19, 0.7) solid 40%;
     top: 50vh;
     font-size: 4.5vh;
-    animation: subtitl 2s forwards;
-    height: 100vh;
+    animation: subtitl 1s forwards;
+    height: 10vh;
 }
 .text7{
-    top:-50vh;
+    top:40vh;
     width: 70vw;
+    height: 20vh;
     right:-15vw;
     text-decoration: underline rgba(255, 239, 19, 0.7) solid 40%;
-    animation: subtitl 2s 1s both;
+    animation: subtitl 1s both;
 
 }
 .text1{
@@ -259,12 +255,15 @@
 .slider{
     width:60vw;
     right:-30vw;
-    top:30vh;
+    top:26vh;
     animation: sliderimage 1s 2s both;
 }
 .slider1{
     width: 60vw;
     aspect-ratio: 3/4;
+}
+.linechart{
+    animation: subtitl 0.5s both;
 }
 .abouttitl{
     position: fixed;
