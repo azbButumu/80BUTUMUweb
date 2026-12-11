@@ -7,7 +7,6 @@ import { useState } from 'react';
 import { Splide, SplideSlide } from '@splidejs/react-splide';
 import { motion } from 'framer-motion'
 export default function About() {
-
   const [first, firsttri] = useState(false);
 var id= setTimeout(()=>{
   firsttri(true);
@@ -29,7 +28,7 @@ var id= setTimeout(()=>{
       rootMargin:'0% 0px -40% 0px',
   });
   const {ref:ref4 ,inView:inView4} = useInView({
-      rootMargin:'0% 0px -65% 0px',
+      rootMargin:'0% 0px 0% 0px',
   });
   const {ref:refre ,inView:inViewre} = useInView({
       rootMargin:'-65% 0px 0% 0px',
@@ -91,9 +90,9 @@ var id= setTimeout(()=>{
           </div>
 
 
-          <h1 className={inView3 ? 'titl2h1':'titl2h1hidden'}>物理部無線班の活動</h1>
-          {inView3 && <p className={inView3 ? 'text7':'text7hidden'} ref={ref4}>{abouttext.text7}</p>}
-          {inView4 && <Aboutrole className="linechart"/>}
+          <h1 className={inView3 ? 'titl2h1':'titl2h1hidden'}> 物理部無線班の活動</h1>
+          {inView3 && <p className={inView3 ? 'text7':'text7hidden'}>{abouttext.text7}</p>}
+          {inView3 && <Aboutrole className="linechart"/>}
 
           </motion.div>
   )

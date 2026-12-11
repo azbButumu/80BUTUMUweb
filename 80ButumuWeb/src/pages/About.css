@@ -55,7 +55,7 @@
     left:-8vw;
 }
 .about{
-    height: 400vh;
+    height: 600vh;
 }
 .hititlhidden{
     position: fixed;
@@ -86,7 +86,7 @@
     top:10vh;
     background-color: rgb(255, 255, 255);
     opacity: 0.0;
-    animation: filterappeare 3s forwards normal;
+    animation: filterappeare 3s forwards ;
 }
 .image,.fadeImage{
     top:-10vh;
@@ -175,7 +175,7 @@
     animation: titlh2 1s ease-out forwards;
 }
 
-.text1appeare,.text2appeare,.text3appeare,.slidertext,.titl2h1,.text7{
+.text1appeare,.text2appeare,.text3appeare,.slidertext{
     font-family: 'Zen Maru Gothic' , sans-serif;
     text-align: center;
     line-height: 1.5;
@@ -187,12 +187,22 @@
     text-underline-offset: -20%;
     animation: subtitl 1s ease-out  forwards;
 }
+.titl2h1,.text7{
+    font-family: 'Zen Maru Gothic' , sans-serif;
+    text-align: center;
+    line-height: 1.5;
+    position: relative;
+    color:rgb(0, 0, 0);
+    z-index: 2;
+    font-weight: 700;
+    text-decoration-skip-ink: none;
+    text-underline-offset: -20%;
+}
 .text1appeare,.text2appeare,.text3appeare,.slidertext{
     text-decoration: underline rgba(255, 98, 19, 0.7) solid 40%;
 }
 .text1appeare{
     top:90vh;
-
     left:12.5vw;
     width: 75vw;
     height: 50vh;
@@ -208,7 +218,7 @@
     height: 30vh;
     left:15vw;
     top:120vh;
-    animation: subtitl 1s 3s ease-out both;
+    animation: subtitl 1s 2s ease-out both;
 }
 .titl2h1hidden,.text7hidden{
     position: relative;
@@ -220,13 +230,15 @@
     top: 50vh;
     font-size: 4.5vh;
     animation: subtitl 1s forwards;
+    right:0;
+    left:0;
     height: 10vh;
 }
 .text7{
-    top:40vh;
-    width: 70vw;
+    top:45vh;
     height: 20vh;
-    right:-15vw;
+    right:0;
+    left:0;
     text-decoration: underline rgba(255, 239, 19, 0.7) solid 40%;
     animation: subtitl 1s both;
 
@@ -256,14 +268,14 @@
     width:60vw;
     right:-30vw;
     top:26vh;
-    animation: sliderimage 1s 2s both;
+    animation: sliderimage 1s 1.5s both;
 }
 .slider1{
     width: 60vw;
     aspect-ratio: 3/4;
 }
 .linechart{
-    animation: subtitl 0.5s both;
+    animation: subtitl 0.5s 1s both;
 }
 .abouttitl{
     position: fixed;

@@ -1,5 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+JP+N&family=Zen+Maru+Gothic&display=swap');
 .linechart{
-    position: sticky;
+    position:relative;
     right:40vw;
     left:10vw;
     width:40vw;
@@ -11,7 +12,7 @@
 }
 
 .line{
-    position: relative;
+    position: absolute;
     right:28.625vw;
     left: 10.625vw;
     top: 3vh;
@@ -31,64 +32,145 @@
     border-radius: 1.5vw 1.5vw 1.5vw 1.5vw;
 }
 .pointsummer{
-    top:-52vh;
+    top:1.5vh;
     background-color: black;
 }
-.pointsummer1{
+.pointsummer1,.pointsummer1last,.point21,.point21last,.pointwinter1,.pointwinter1last,.point31,.point3last,.pointspring1,.pointspring1last,.pointjustbefore1,.pointjustbefore1last,.pointgoal1,.pointgoal1last{
     position: absolute;
-    top:1.5vh;
     right:26.5vw;
     left:8.5vw;
-    background-image: radial-gradient(circle, rgb(255, 0, 13),rgb(255, 242, 206));
+    background-image: radial-gradient(circle, rgba(0, 255, 64, 0.856),rgba(94, 255, 0, 0.603));
     width: 5vw;
     height: 5vw;
     z-index: 3;
-    border-radius: 2.5vw 2.5vw 2.5vw 2.5vw;
-    animation: on 1s 0.5s both;
+    border-radius: 2.5vh 2.5vh 2.5vh 2.5vh;
+}
+.pointsummer1,.pointsummer1last{
+    top:1vh;
+}
+.point21,.point21last{
+    top:14.5vh;
+}
+.pointwinter1,.pointwinter1last{
+    top:28.25vh;
+}
+.point31,.point31last{
+    top:36vh;
+}
+.pointspring1,.pointspring1last{
+    top:45.5vh;
+}
+.pointjustbefore1,.pointjustbefore1last{
+    top:51.5vh;
+}
+.pointgoal1,.pointgoal1last{
+    top:55.25vh;
+}
+.pointsummer1{
+   animation: on 1s 0.5s both;
+}
+.point21,.pointwinter1,.point31,.pointspring1,.pointjustbefore1,.pointgoal1{
+   animation: on 0.75s 0.5s both;
+}
+.pointsummer1last,.point21last,.pointwinter1last,.point31last,.pointspring1last,.pointjustbefore1last,.pointgoal1last{
+    animation: off 0.75s 0.7s both;
 }
 @keyframes on {
     from{opacity: 0.0;}
     to{opacity: 1.0;}
 }
+@keyframes off {
+    from{opacity: 1.0;}
+    to{opacity: 0.0;}
+}
 .point2{
     background-color: black;
-    top:-40vh;
+    top:13.5vh;
 }
 .pointwinter{
     background-color: black;
-    top:-28vh;
+    top:25.5vh;
 }
 .point3{
     background-color: black;
-    top:-22vh;
+    top:31.5vh;
 }
 .pointspring{
     background-color: black;
-    top:-14vh;
+    top:39.5vh;
 }
 .pointjustbefore{
     background-color: black;
-    top:-10vh;
+    top:43.5vh;
 }
 .pointgoal{
-    top:-8vh;
+    top:45.5vh;
     background-color: red;
 }
 
 .line1,.line2{
-    position: fixed;
     z-index: 1;
     height: 0.3vh;
     background-color: black;
 }
 .line1{
-    top:38vh;
-    left:21.5vw;
-    width: 20vw;
+    position: absolute;
+    top:2.5vh;
+    left:10vw;
+    width: 19.5vw;
 }
 .line2{
-    top:42.15vh;
+    position: absolute;
+    top:5.25vh;
     rotate: 30deg;
-    left:39.5vw;
-    width: 30vw;
+    left:27.8vw;
+    width: 20vw;
+}
+.titl,.summer{
+    font-family: 'Zen Maru Gothic' , sans-serif;
+    text-align: center;
+    z-index: 2;
+    color:black;
+    position: absolute;
+    font-weight: 700;
+    line-height: 1.5;
+    text-decoration-skip-ink: none;
+    text-underline-offset: -20%;
+    text-decoration: underline rgba(255, 239, 19, 0.7) solid 40%;
+    animation: appeare 1s 2.5s both;
+    width:40vw;
+    word-break: break-all;
+}
+@keyframes appeare {
+    from{opacity: 0.0;}
+    to{opacity: 1.0;}
+}
+.titl{
+    left:45vw;
+    top:-5vh;
+    font-size:5vh;
+}
+.summer{
+    left:45vw;
+    top:6vh;
+    font-size:2vh;
+}
+.imageS1{
+    height: 30vh;
+    aspect-ratio: auto 3/4;
+    top:65vh;
+    left:0vw;
+    position: absolute;
+}
+.next{
+    font-family: 'Zen Maru Gothic' , sans-serif;
+    font-weight: 700;
+    position: absolute;
+    text-decoration-skip-ink: none;
+    text-underline-offset: -20%;
+    text-decoration: underline rgba(255, 239, 19, 0.7) solid 40%;
+    top:120vh;
+    right:-45vw;
+    font-size: 3vh;
+    color: black;
 }
