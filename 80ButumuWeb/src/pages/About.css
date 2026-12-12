@@ -237,10 +237,11 @@
 .text7{
     top:45vh;
     height: 20vh;
-    right:0;
-    left:0;
+    right:15vw;
+    left:15vw;
     text-decoration: underline rgba(255, 239, 19, 0.7) solid 40%;
     animation: subtitl 1s both;
+    width:70vw;
 
 }
 .text1{

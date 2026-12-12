@@ -1,60 +1,103 @@
 import './aboutrole.css'
 import { abouttext } from '../assets/abouttext'
-import { motion } from 'framer-motion'
+import { easeOut, motion } from 'framer-motion'
 import { useRef, useState } from 'react'
 export default function Aboutrole(){
     const [pointposition, pointlocate] = useState(0);
     const target = useRef(null);
-
-    
+    const line1position = [0.025,0.157,0.295,0.37,0.465,0.525,0.565];
+    const line2position = [5.25,13,26,32.7,41.7,47.7,51.7];
+    const line2degree = [30,-30,-40,-50,-60,-60,-60];
+    const line2left = [27.8,27.8,27,25.6,24.3,24.3,24.3]
     const scroll = () => {
         if(target.current){
             var tagretpoint = target.current.offsetTop;
               window.scrollBy({
-              top:-(tagretpoint-window.innerHeight*2.0),
+              top:-(tagretpoint+window.innerHeight*0.9),
               behavior: 'smooth'
             })
         }
        pointlocate(  (pointposition) => pointposition + 1)
        
     }
-    console.log(pointposition);
-    return( <div className='totalline' ref={target}>
-    <div className="linechart">
-        <div className='line'>
+    const position = pointposition%7
+    const pos = position+10
+    const posi = position+19
+    const posit = position+16
+    return( <div className='totalline'>
+    <div className="linechart" >
+        <div className='line'ref={target}>
             </div>
-            <div className="pointsummer"></div>
-            <div className={pointposition%7==0 ? "pointsummer1":(pointposition==1 ? "pointsummer1last":'')}></div>
+            <div className="pointsummer" ></div>
+            <div className={position==0 ? "pointsummer1":(position==1 ? "pointsummer1last":'')}></div>
             <div className="point2"></div>
-            <div className={pointposition%7==1 ? "point21":(pointposition==2 ? "point21last":'')}></div>
+            <div className={position==1 ? "point21":(position==2 ? "point21last":'')}></div>
             <div className="pointwinter"></div>
-            <div className={pointposition%7==2 ? "pointwinter1":(pointposition==3 ? "pointwinter1last":'')}></div>
+            <div className={position==2 ? "pointwinter1":(position==3 ? "pointwinter1last":'')}></div>
             <div className="point3"></div>
-            <div className={pointposition%7==3 ? "point31":(pointposition==4 ? "point31last":'')}></div>
+            <div className={position==3 ? "point31":(position==4 ? "point31last":'')}></div>
             <div className="pointspring"></div>
-            <div className={pointposition%7==4 ? "pointspring1":(pointposition==5 ? "pointspring1last":'')}></div>
+            <div className={position==4 ? "pointspring1":(position==5 ? "pointspring1last":'')}></div>
             <div className="pointjustbefore"></div>
-            <div className={pointposition%7==5 ? "pointjustbefore1":(pointposition==6 ? "pointjustbefore1last":'')}></div>
+            <div className={position==5 ? "pointjustbefore1":(position==6 ? "pointjustbefore1last":'')}></div>
             <div className="pointgoal"></div>
-            <div className={pointposition%7==6 ? "pointgoal1":(pointposition==0 ? "pointgoal1last":'')}></div>
+            <div className={position==6 ? "pointgoal1":(position==0&&pointposition/2!=0 ? "pointgoal1last":'')}></div>
 
             <motion.div 
               className='line1'
+              key={position}
               initial={{clipPath: 'inset(0% 100% 0 0)'}}
               animate={{clipPath: 'inset(0% 0% 0 0)'}}
-              transition={{duration: 0.5, delay:1.0, }}
+              transition={{duration: 0.5, delay:1.0}}
+              style={{
+                top:window.innerHeight*line1position[position],
+              }}
               ></motion.div>
               
             <motion.div 
               className='line2'
+              key={pos}
               initial={{clipPath: 'inset(100% 100% 0 0)'}}
               animate={{clipPath: 'inset(0% 0% 0% 0%)'}}
               transition={{duration: 0.4, delay:1.5}}
+              style={{
+                top:line2position[position]+"vh",
+                left:line2left[position]+"vw",
+                rotate:line2degree[position],
+              }}
               ></motion.div>
             
-           
-          <p className="titl">夏期間</p>
-          <p className='summer'>{abouttext.textsummer}</p>
+          <motion.p 
+           className="titlsummer"
+           key={posit}
+           initial={{opacity:0.0}}
+           animate={{opacity:1.0}}
+           transition={{duration: 0.4, delay:2.0}}
+           >
+            {position==0 && "夏期間"}
+            {position==1 && "二学期"}
+            {position==2 && "冬期間"}
+            {position==3 && "三学期"}
+            {position==4 && "晴期間"}
+            {position==5 && "直前期"}
+            {position==6 && "文化祭"}
+            </motion.p>
+          
+          <motion.p 
+           className='summer'
+           key={posi}
+           initial={{opacity:0.0}}
+           animate={{opacity:1.0}}
+           transition={{duration: 0.4, delay:2.0,function: easeOut}}
+           >
+            {position==0 ? abouttext.textsummer:abouttext.none}
+            {position==1 ? abouttext.text2nd:abouttext.none}
+            {position==2 ? abouttext.textwinter:abouttext.none}
+            {position==3 ? abouttext.text3rd:abouttext.none}
+            {position==4 ? abouttext.textspring:abouttext.none}
+            {position==5 ? abouttext.textjustbefore:abouttext.none}
+            {position==6 ? abouttext.textgoal:abouttext.none}
+            </motion.p>
           <img alt="仮画像" src = "IMG_2014.jpeg" className='imageS1'></img>
           <p className="next" onClick={scroll}>NEXT→</p>
             </div>

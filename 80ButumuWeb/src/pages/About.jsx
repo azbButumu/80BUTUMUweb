@@ -25,7 +25,7 @@ var id= setTimeout(()=>{
   });
   const {ref:ref3 ,inView:inView3} = useInView({
       triggerOnce:true,
-      rootMargin:'0% 0px -40% 0px',
+      rootMargin:'0% 0px -65% 0px',
   });
   const {ref:ref4 ,inView:inView4} = useInView({
       rootMargin:'0% 0px 0% 0px',

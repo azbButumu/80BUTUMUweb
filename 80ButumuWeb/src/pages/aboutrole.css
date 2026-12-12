@@ -115,18 +115,15 @@
 }
 .line1{
     position: absolute;
-    top:2.5vh;
     left:10vw;
     width: 19.5vw;
 }
 .line2{
     position: absolute;
-    top:5.25vh;
-    rotate: 30deg;
     left:27.8vw;
     width: 20vw;
 }
-.titl,.summer{
+.titlsummer,.summer{
     font-family: 'Zen Maru Gothic' , sans-serif;
     text-align: center;
     z-index: 2;
@@ -137,7 +134,6 @@
     text-decoration-skip-ink: none;
     text-underline-offset: -20%;
     text-decoration: underline rgba(255, 239, 19, 0.7) solid 40%;
-    animation: appeare 1s 2.5s both;
     width:40vw;
     word-break: break-all;
 }
@@ -145,7 +141,7 @@
     from{opacity: 0.0;}
     to{opacity: 1.0;}
 }
-.titl{
+.titlsummer{
     left:45vw;
     top:-5vh;
     font-size:5vh;
