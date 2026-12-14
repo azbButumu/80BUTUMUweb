@@ -1,5 +1,6 @@
 import './About.css'
 import Aboutrole from  './aboutrole.jsx'
+import datework from './DateWork.jsx'
 import '@splidejs/react-splide/css'
 import { useInView } from 'react-intersection-observer';
 import { abouttext } from '../assets/abouttext'
@@ -54,6 +55,8 @@ var id= setTimeout(()=>{
                   {!first && <h1 className='backfirst3'>ABOUT</h1>}
                   {!first && <h1 className='backfirst4'>PRODUCT</h1>}
           <h1 ref={refre} className={first? 'h1titl':'hititlhidden'}>物理部無線班</h1>
+
+           <div className='period1' >         
            <h2 className={inView ? 'h2move':'h2wait' }>物理部無線班とは</h2>{inView&&<div className={inView ? 'backh2move':'backh2' }></div>}
            <div ref={ref} className={inView ? 'text1appeare':'text1' }>
            {inView && (<>
@@ -88,12 +91,20 @@ var id= setTimeout(()=>{
           </Splide>
           </>)}
           </div>
+          </div>
 
 
+          <div className='period2'>
           <h1 className={inView3 ? 'titl2h1':'titl2h1hidden'}> 物理部無線班の活動</h1>
           {inView3 && <p className={inView3 ? 'text7':'text7hidden'}>{abouttext.text7}</p>}
           {inView3 && <Aboutrole className="linechart"/>}
+          </div>
 
+          <div className='period3'>
+          <datework/>
+          </div>
           </motion.div>
+
+
   )
 }
