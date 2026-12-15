@@ -170,3 +170,27 @@
     font-size: 3vh;
     color: black;
 }
+.slider2{
+    position:absolute;
+    top: 22vh;
+    left:44vw;
+}
+.sliderp2{
+    aspect-ratio: 3/4;
+    height:28vh;
+}
+.slider2 .splide__arrow--prev{
+    top:14vh;
+    left: -5vw;
+    background-color: rgba(255, 255, 255, 0);
+}
+.slider2 .splide__arrow--next{
+    top:14vh;
+    right: -2vw;
+    background-color: rgba(255, 255, 255, 0);
+}
+.slidertext{
+    text-decoration: underline rgba(255, 239, 19, 0.7) solid 40%;
+    font-weight: 700;
+    font-size: 1.5vh;
+}

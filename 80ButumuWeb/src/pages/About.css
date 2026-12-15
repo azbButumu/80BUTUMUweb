@@ -26,7 +26,7 @@
     height:180vh;
     width:90vw;
     left:5vw;
-    border-radius: 4vh 4vh 4vh 4vh;
+    border-radius: 20vh 20vh 20vh 20vh;
 }
 .period2{
     position:relative;
@@ -35,7 +35,7 @@
     top:110vh;
     width:90vw;
     left:5vw;
-    border-radius: 4vh 4vh 4vh 4vh;
+    border-radius: 20vh 20vh 20vh 20vh;
     height: 170vh;
 }
 .period3{
@@ -45,7 +45,7 @@
     top:140vh;
     width:90vw;
     left:5vw;
-    border-radius: 4vh 4vh 4vh 4vh;
+    border-radius: 20vh 20vh 20vh 20vh;
     height: 180vh;
 }
 .backfirst{

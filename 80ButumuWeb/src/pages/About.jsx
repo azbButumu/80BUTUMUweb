@@ -95,7 +95,7 @@ var id= setTimeout(()=>{
 
 
           <div className='period2'>
-          <h1 className={inView3 ? 'titl2h1':'titl2h1hidden'}> 物理部無線班の活動</h1>
+          <h1 className={inView3 ? 'titl2h1':'titl2h1hidden'}> 一年の活動風景</h1>
           {inView3 && <p className={inView3 ? 'text7':'text7hidden'}>{abouttext.text7}</p>}
           {inView3 && <Aboutrole className="linechart"/>}
           </div>

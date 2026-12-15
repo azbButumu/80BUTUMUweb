@@ -2,6 +2,7 @@ import './aboutrole.css'
 import { abouttext } from '../assets/abouttext'
 import { easeOut, motion } from 'framer-motion'
 import { useRef, useState } from 'react'
+import { Splide, SplideSlide } from '@splidejs/react-splide';
 export default function Aboutrole(){
     const [pointposition, pointlocate] = useState(0);
     const target = useRef(null);
@@ -99,10 +100,32 @@ export default function Aboutrole(){
             {position==6 ? abouttext.textgoal:abouttext.none}
             </motion.p>
           <img alt="仮画像" src = "IMG_2014.jpeg" className='imageS1'></img>
+          {position==0 && <Splide
+              className='slider2'
+              aria-label="スライダー１"
+              options={{
+                autoplay: false,
+                perPage:1,
+                type: 'loop',
+                arrows: true,
+              }}
+           >
+          <SplideSlide>
+            <img src = "IMG_2014.jpeg" className='sliderp2'></img>
+            <p className='slidertext'>ボドゲを楽しむ物無員</p>
+          </SplideSlide>
+          <SplideSlide>
+            <img src = "IMG_2014.jpeg" className='sliderp2'></img>
+            <p className='slidertext'>ゲーム制作用のソフトの講座を受けています</p>
+          </SplideSlide>
+          <SplideSlide>
+            <img src = "IMG_2014.jpeg" className='sliderp2'></img>
+            <p className='slidertext'>これは外遊びをしている物無員</p>
+          </SplideSlide>
+          </Splide>}
           <p className="next" onClick={scroll}>NEXT→</p>
             </div>
-
-             </div>
+            </div>
 
 )
 }
