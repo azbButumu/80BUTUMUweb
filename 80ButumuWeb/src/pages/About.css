@@ -21,7 +21,7 @@
 .period1{
     position:relative;
     top:80vh;
-    background-color: rgba(255, 255, 255, 0.89);
+    background-color: rgba(255, 192, 120, 0.89);
     z-index:3;
     height:180vh;
     width:90vw;
@@ -30,7 +30,7 @@
 }
 .period2{
     position:relative;
-    background-color: rgba(255, 212, 162, 0.89);
+    background-color: rgba(255, 230, 162, 0.89);
     z-index:3;
     top:110vh;
     width:90vw;
@@ -41,7 +41,7 @@
 .period3{
     position:relative;
     background-color: rgba(255, 191, 162, 0.89);
-    z-index:3;
+    z-index:1;
     top:140vh;
     width:90vw;
     left:5vw;
@@ -126,6 +126,8 @@
 
 }
 .imageA,.imageB,.imageC,.imageD{
+    outline: 1vw solid rgba(255, 160, 113, 0.8);
+    outline-offset: -3vh;
     height: 100vh;
     width: 100vw;
     position: absolute;
@@ -149,6 +151,8 @@
     position: relative;
     height: 28vh;
     z-index: 2;
+    outline: 0.5vw solid rgb(255, 184, 92);
+    outline-offset: -1vh;
 }
 .printimage{
     aspect-ratio: 3/4;
@@ -214,13 +218,13 @@
     text-underline-offset: -20%;
     animation: subtitl 1s ease-out  forwards;
 }
-.titl2h1,.text7{
+.titl2h1,.text7,.titl3h1{
     font-family: 'Zen Maru Gothic' , sans-serif;
     text-align: center;
     line-height: 1.5;
     position: relative;
     color:rgb(0, 0, 0);
-    z-index: 2;
+    z-index: 3;
     font-weight: 700;
     text-decoration-skip-ink: none;
     text-underline-offset: -20%;
@@ -247,13 +251,12 @@
     top:40vh;
     animation: subtitl 1s 2s ease-out both;
 }
-.titl2h1hidden,.text7hidden{
+.titl2h1hidden,.text7hidden,.titl3h1hidden{
     position: relative;
     opacity: 0.0;
     top:100vh;
 }
-.titl2h1{
-    text-decoration: underline rgba(255, 239, 19, 0.7) solid 40%;
+.titl2h1,.titl3h1{
     top: 5vh;
     font-size: 4vh;
     animation: subtitl 1s forwards;
@@ -261,6 +264,12 @@
     width:80vw;
     right:-5vw;
     left:-8vw;
+}
+.titl2h1{
+    text-decoration: underline rgba(255, 239, 19, 0.7) solid 40%;
+}
+.titl3h1{
+    text-decoration: underline rgba(255, 98, 98, 0.7) solid 40%;
 }
 .text7{
     top:0vh;
@@ -302,7 +311,7 @@
     width: 60vw;
     aspect-ratio: 3/4;
 }
-.linechart{
+.linechart,.datechart{
     animation: subtitl 0.5s 1s both;
 }
 .abouttitl{

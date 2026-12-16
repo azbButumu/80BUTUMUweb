@@ -1,3 +1,56 @@
-.titl3{
+@import url('https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+JP+N&family=Zen+Maru+Gothic&display=swap');
+.titl3,.normaldatetitl,.normaldate{
+    position: absolute;
     z-index:3;
+    left:10vw;
+    text-decoration: underline rgba(255, 98, 98, 0.7) solid 40%;
+    font-weight: 700;
+    font-family: 'Zen Maru Gothic' , sans-serif;
+    line-height: 1.5;
+    text-decoration-skip-ink: none;
+    text-underline-offset: -20%;
+}
+.titl3{
+    top:14vh;
+    font-size: 2.5vh;
+    text-align: center;
+    width:70vw;
+}
+.normaldatetitl{
+    top:23vh;
+    font-size: 4vh;
+    text-align: center;
+    width:40vw;
+    left:5vw;
+    animation: rotate 1.5s both;
+    animation-timing-function: linear(
+        0 0%,
+        0.02 10%,
+        0.07 20%,
+        0.20 30%,
+        0.4 40%,
+        0.4 60%,
+        0.45 70%,
+        0.55 80%,
+        0.68 90%,
+        1 100%
+    );
+}
+@keyframes rotate {
+    from{transform: rotate(70deg); opacity: 0.0;}
+    60%{opacity: 1.0;}
+    to{transform: rotate(0deg);}
+}
+.normaldate{
+    top:33vh;
+    text-align: center;
+    font-size: 1.5vh;
+    width:42vw;
+}
+.imageD1{
+    position: absolute;
+    top:33vh;
+    aspect-ratio: 3/4;
+    height:40vw;
+    right:5vw;
 }

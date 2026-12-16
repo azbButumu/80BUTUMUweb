@@ -24,6 +24,8 @@ export default function Aboutrole(){
     const position = pointposition%7
     const pos = position+10
     const posi = position+19
+    const posii = position+24
+    const posiii = position+30
     const posit = position+16
     return( <div className='totalline'>
     <div className="linechart" >
@@ -85,7 +87,7 @@ export default function Aboutrole(){
             </motion.p>
           
           <motion.p 
-           className='summer'
+           className='section1'
            key={posi}
            initial={{opacity:0.0}}
            animate={{opacity:1.0}}
@@ -98,32 +100,50 @@ export default function Aboutrole(){
             {position==4 ? abouttext.textspring:abouttext.none}
             {position==5 ? abouttext.textjustbefore:abouttext.none}
             {position==6 ? abouttext.textgoal:abouttext.none}
-            </motion.p>
-          <img alt="仮画像" src = "IMG_2014.jpeg" className='imageS1'></img>
+          </motion.p>
+          {position==0 && <img alt="仮画像" src = "IMG_2014.jpeg" className='imageS1'></img>}
+          {position==0 && <img alt="仮画像" src = "IMG_2014.jpeg" className='imageS2'></img>}
           {position==0 && <Splide
               className='slider2'
               aria-label="スライダー１"
               options={{
                 autoplay: false,
                 perPage:1,
-                type: 'loop',
+                type:'slide',
                 arrows: true,
               }}
            >
           <SplideSlide>
             <img src = "IMG_2014.jpeg" className='sliderp2'></img>
-            <p className='slidertext'>ボドゲを楽しむ物無員</p>
+            <p className='slidertext1'>ボドゲを楽しむ物無員。物無員は旅行に行くと部員で固まってトランプをしています。</p>
           </SplideSlide>
           <SplideSlide>
             <img src = "IMG_2014.jpeg" className='sliderp2'></img>
-            <p className='slidertext'>ゲーム制作用のソフトの講座を受けています</p>
+            <p className='slidertext1'>ゲーム制作用のソフトの講座を受けています。この他にも、展示物である中一ゲーの開発に重きを置いた講座もあります。</p>
           </SplideSlide>
           <SplideSlide>
             <img src = "IMG_2014.jpeg" className='sliderp2'></img>
-            <p className='slidertext'>これは外遊びをしている物無員</p>
+            <p className='slidertext1'>これは外遊びをしている物無員。因みに、物理部無線班では何故か足にボールが当たると校庭一周です</p>
           </SplideSlide>
           </Splide>}
           <p className="next" onClick={scroll}>NEXT→</p>
+          
+          
+          <motion.p 
+           className='section2'
+           key={posii}
+           initial={{opacity:0.0}}
+           animate={{opacity:1.0}}
+           transition={{duration: 0.4, delay:2.2,function: easeOut}}
+           >
+            {position==0 ? abouttext.textsummer2:abouttext.none}
+            {position==1 ? abouttext.text2nd:abouttext.none}
+            {position==2 ? abouttext.textwinter:abouttext.none}
+            {position==3 ? abouttext.text3rd:abouttext.none}
+            {position==4 ? abouttext.textspring:abouttext.none}
+            {position==5 ? abouttext.textjustbefore:abouttext.none}
+            {position==6 ? abouttext.textgoal:abouttext.none}
+          </motion.p>
             </div>
             </div>
 

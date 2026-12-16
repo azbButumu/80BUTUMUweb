@@ -123,7 +123,7 @@
     left:27.8vw;
     width: 20vw;
 }
-.titlsummer,.summer{
+.titlsummer,.section1,.section2{
     font-family: 'Zen Maru Gothic' , sans-serif;
     text-align: center;
     z-index: 2;
@@ -137,19 +137,21 @@
     width:40vw;
     word-break: break-all;
 }
-@keyframes appeare {
-    from{opacity: 0.0;}
-    to{opacity: 1.0;}
-}
 .titlsummer{
     left:45vw;
     top:-5vh;
     font-size:5vh;
 }
-.summer{
+.section1{
     left:45vw;
     top:6vh;
     font-size:2vh;
+}
+.section2{
+    left:45vw;
+    top:74vh;
+    font-size:2vh;
+
 }
 .imageS1{
     height: 30vh;
@@ -157,6 +159,19 @@
     top:65vh;
     left:0vw;
     position: absolute;
+    border-radius: 2vh 2vh 2vh 2vh;
+
+}
+.imageS2{
+    width: 22.5vh;
+    aspect-ratio: 4/3;
+    top:96vh;
+    left:0vw;
+    position: absolute;
+    border-radius: 2vh 2vh 2vh 2vh;
+}
+.imageS1,.imageS2{
+    animation:appeare 0.4s 2.0s both;
 }
 .next{
     font-family: 'Zen Maru Gothic' , sans-serif;
@@ -174,6 +189,7 @@
     position:absolute;
     top: 22vh;
     left:44vw;
+    animation:appeare 0.4s 2.0s both;
 }
 .sliderp2{
     aspect-ratio: 3/4;
@@ -189,8 +205,16 @@
     right: -2vw;
     background-color: rgba(255, 255, 255, 0);
 }
-.slidertext{
+.slidertext1{
+    font-family: 'Zen Maru Gothic' , sans-serif;
+    text-decoration-skip-ink: none;
+    text-underline-offset: -20%;
     text-decoration: underline rgba(255, 239, 19, 0.7) solid 40%;
     font-weight: 700;
     font-size: 1.5vh;
+    text-align: center;
+}
+@keyframes appeare {
+    from{opacity: 0.0;}
+    to{opacity: 1.0;}
 }

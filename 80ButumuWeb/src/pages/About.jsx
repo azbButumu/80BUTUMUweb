@@ -1,6 +1,6 @@
 import './About.css'
 import Aboutrole from  './aboutrole.jsx'
-import datework from './DateWork.jsx'
+import Datework from './DateWork.jsx'
 import '@splidejs/react-splide/css'
 import { useInView } from 'react-intersection-observer';
 import { abouttext } from '../assets/abouttext'
@@ -29,7 +29,8 @@ var id= setTimeout(()=>{
       rootMargin:'0% 0px -65% 0px',
   });
   const {ref:ref4 ,inView:inView4} = useInView({
-      rootMargin:'0% 0px 0% 0px',
+      triggerOnce:true,
+      rootMargin:'0% 0px -90% 0px',
   });
   const {ref:refre ,inView:inViewre} = useInView({
       rootMargin:'-65% 0px 0% 0px',
@@ -98,10 +99,11 @@ var id= setTimeout(()=>{
           <h1 className={inView3 ? 'titl2h1':'titl2h1hidden'}> 一年の活動風景</h1>
           {inView3 && <p className={inView3 ? 'text7':'text7hidden'}>{abouttext.text7}</p>}
           {inView3 && <Aboutrole className="linechart"/>}
+          <div ref={ref4}  style={{position:"absolute", top:"140vh", height:"40vh", width:"30vw"}}></div>
           </div>
-
           <div className='period3'>
-          <datework/>
+          <h1 className={inView4 ? 'titl3h1':'titl3h1hidden'}> 日々の活動</h1>
+          {inView4 && <Datework className="datechart"/>}
           </div>
           </motion.div>
 
