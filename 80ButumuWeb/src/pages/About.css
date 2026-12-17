@@ -124,10 +124,21 @@
 .fadeImage{
     animation: back 3s ease-out forwards; 
 
-}
-.imageA,.imageB,.imageC,.imageD{
-    outline: 1vw solid rgba(255, 160, 113, 0.8);
+}/*
+.image::after{
+    position:fixed;
+    background-color: rgba(255, 85, 0, 0);
+    top:-5vh;
+    height:120vh;
+    width:94vw;
+    left:3vw;
+    right:3vw;
+    outline: 0.75vw solid rgb(255, 185, 144);
     outline-offset: -3vh;
+    content: "";
+    z-index:2;
+}*/
+.imageA,.imageB,.imageC,.imageD{
     height: 100vh;
     width: 100vw;
     position: absolute;
@@ -151,7 +162,7 @@
     position: relative;
     height: 28vh;
     z-index: 2;
-    outline: 0.5vw solid rgb(255, 184, 92);
+    outline: 0.5vw solid rgb(255, 255, 255);
     outline-offset: -1vh;
 }
 .printimage{

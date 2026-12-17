@@ -1,8 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+JP+N&family=Zen+Maru+Gothic&display=swap');
-.titl3,.normaldatetitl,.normaldate{
+.titl3,.normaldatetitl,.normaldate,.normaldate1,.normaldate2,.normaldatelast,.pergraidetitl{
     position: absolute;
     z-index:3;
-    left:10vw;
     text-decoration: underline rgba(255, 98, 98, 0.7) solid 40%;
     font-weight: 700;
     font-family: 'Zen Maru Gothic' , sans-serif;
@@ -10,11 +9,31 @@
     text-decoration-skip-ink: none;
     text-underline-offset: -20%;
 }
+.titl3,.normaldatetitl,.normaldate,.normaldate2{
+    left:10vw;
+}
 .titl3{
     top:14vh;
     font-size: 2.5vh;
     text-align: center;
     width:70vw;
+}
+.pergraidetitl{
+    top:120vh;
+    font-size: 4vh;
+    text-align: center;
+    width: 70vw;
+    left:5vw;
+    animation:cliper 1.0s 0.5s both;
+    animation-timing-function: linear(
+        0 0%
+        0.85 50%
+        1.0 100%
+    );
+}
+@keyframes cliper {
+    from{clip-path: inset(0 100% 0 0);}
+    to{clip-path: inset(0 0 0 0);}
 }
 .normaldatetitl{
     top:23vh;
@@ -46,11 +65,94 @@
     text-align: center;
     font-size: 1.5vh;
     width:42vw;
+    animation: appeare 1s 0.5s both;
+}
+.normaldate1{
+    top:60vh;
+    right:5vw;
+    text-align: center;
+    font-size: 1.5vh;
+    width:35vw;
+    animation: appeare 1s 1.5s both;
+}
+.normaldate2{
+    top:92vh;
+    text-align: center;
+    font-size: 1.5vh;
+    width:35vw;
+    animation: appeare 1s 1.5s both;
+}
+.normaldatelast{
+    top:112vh;
+    text-align: center;
+    font-size: 1.5vh;
+    width:35vw;
+    animation: appeare 1s 2.0s both;
+    left:15vw
+}
+.imageD1,.imageD2,.imageD3,.imageD4,.imageD5,.imageD6{
+    position: absolute;
+    border-radius: 10vh 10vh 10vh 10vh;
 }
 .imageD1{
-    position: absolute;
     top:33vh;
     aspect-ratio: 3/4;
     height:40vw;
     right:5vw;
+    animation: appeare 1s 0.5s both;
+}
+.imageD2{
+    top:1vh;
+    aspect-ratio: 4/3;
+    height: 30vw;
+    left:15vw;
+    animation: appeare 1s 1.5s both;
+}
+.imageD3,.imageD4{
+    aspect-ratio: 3/4;
+    height:30vw;
+    animation: appeare 1s 1.5s both;
+}
+.imageD3{
+    top:19vh;
+    left:10vw;
+}
+.imageD4{
+    top:19vh;
+    left:35vw;
+}
+.imageD5,.imageD6{
+    aspect-ratio: 4/3;
+    height:30vw;
+    animation: appeare 1s 2.0s both;
+    right:0vw;
+    border-radius: 2vh 2vh 2vh 2vh;
+}
+.imageD5{
+    top:10vh;
+}
+.imageD6{
+    top:29vh;
+}
+.scl{
+    background-color: rgba(0, 255, 255, 0);
+    position: absolute;
+    height:32vh;
+    aspect-ratio: 1/1;
+    border-radius: 20vh 20vh 20vh 20vh;
+    top:60vh;
+    left:-8vw;
+    z-index: 2;
+    overflow: hidden;
+}
+.sclhalf{
+    position: absolute;
+    background-color: rgba(0, 255, 255, 0);
+    height: 50vh;
+    aspect-ratio: 1/2;
+    right:3vw;
+    border-radius: 25vh 0 0 25vh;
+    z-index:2;
+    top:75vh;
+    overflow: hidden;
 }
