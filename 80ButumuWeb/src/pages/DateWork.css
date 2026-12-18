@@ -1,35 +1,65 @@
 @import url('https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+JP+N&family=Zen+Maru+Gothic&display=swap');
-.titl3,.normaldatetitl,.normaldate,.normaldate1,.normaldate2,.normaldatelast,.pergraidetitl{
+.titl3,.normaldatetitl,.normaldate,.normaldate1,.normaldate2,.normaldatelast,.projecttitl,.project,.holidaytitl,.holiday,.holiday1,.persontitl,.person,.personm1titl,.personm1{
     position: absolute;
     z-index:3;
-    text-decoration: underline rgba(255, 98, 98, 0.7) solid 40%;
     font-weight: 700;
     font-family: 'Zen Maru Gothic' , sans-serif;
     line-height: 1.5;
     text-decoration-skip-ink: none;
     text-underline-offset: -20%;
 }
-.titl3,.normaldatetitl,.normaldate,.normaldate2{
+.titl3,.normaldatetitl,.normaldate,.normaldate1,.normaldate2,.normaldatelast,.project,.holidaytitl,.holiday,.holiday1,.person,.persontitl,.personm1,.personm1titl{
+    text-decoration: underline rgba(255, 98, 98, 0.7) solid 40%;
+}
+.titl3,.normaldatetitl,.normaldate,.normaldate2,.project,.holidaytitl,.person,.persontitl,.personm1,.personm1titl{
     left:10vw;
 }
 .titl3{
     top:14vh;
     font-size: 2.5vh;
-    text-align: center;
-    width:70vw;
+    text-align: left;
+    width:80vw;
 }
-.pergraidetitl{
+.holidaytitl{
     top:120vh;
     font-size: 4vh;
     text-align: center;
-    width: 70vw;
-    left:5vw;
-    animation:cliper 1.0s 0.5s both;
-    animation-timing-function: linear(
-        0 0%
-        0.85 50%
-        1.0 100%
-    );
+    width:50vw;
+    right:80vw;
+    animation: cliper 0.5s 0.5s both;
+}
+.holiday,.holiday1{
+    left:10vw;
+    text-align: center;
+    font-size: 1.5vh;
+    width:35vw;
+    animation: appeare 0.5s 0.5s both;
+}
+.holiday{
+    top:130vh;
+}
+.holiday1{
+    top:150vh;
+}
+.projecttitl{
+    top:165vh;
+    font-size: 4vh;
+    text-align: center;
+    width: 40vw;
+    right:5vw;
+    animation:cliper 0.4s 0.5s both;
+    animation-timing-function: ease-out;
+}
+.projecttitl::after{
+    content: "";
+    position: absolute;
+    z-index: -1;;
+    top: 4vh;
+    right:10vw;
+    width:20vw;
+    height:1.5vh;
+    background-color: rgba(255, 98, 98, 0.7);
+    animation: cliper 0.8s 0.5s ease-in both;
 }
 @keyframes cliper {
     from{clip-path: inset(0 100% 0 0);}
@@ -90,7 +120,7 @@
     animation: appeare 1s 2.0s both;
     left:15vw
 }
-.imageD1,.imageD2,.imageD3,.imageD4,.imageD5,.imageD6{
+.imageD1,.imageD2,.imageD3,.imageD4,.imageD5,.imageD6,.imageD7,.imageD8{
     position: absolute;
     border-radius: 10vh 10vh 10vh 10vh;
 }
@@ -121,18 +151,41 @@
     top:19vh;
     left:35vw;
 }
-.imageD5,.imageD6{
+.imageD5,.imageD6,.imageD7,.imageD8{
     aspect-ratio: 4/3;
     height:30vw;
-    animation: appeare 1s 2.0s both;
     right:0vw;
     border-radius: 2vh 2vh 2vh 2vh;
 }
+.imageD5,.imageD6{
+    animation: appeare 1s 2.0s both;
+}
+.imageD7,.imageD8{
+    animation: appeare 1s 0.8s both;
+}
+
 .imageD5{
     top:10vh;
 }
 .imageD6{
     top:29vh;
+}
+.imageD7{
+    top:0vh;
+}
+.imageD8{
+    top:18vh;
+}
+.holidaywindow{
+    position: absolute;
+    top:131vh;
+    right:3vw;
+    width:40vw;
+    height:35vh;
+    background-color: rgba(0, 255, 255, 0);
+    z-index: 3;
+    overflow:hidden ;
+    border-radius: 10vh 10vh 10vh 10vh;
 }
 .scl{
     background-color: rgba(0, 255, 255, 0);
@@ -155,4 +208,108 @@
     z-index:2;
     top:75vh;
     overflow: hidden;
+}
+.project{
+    top:175vh;
+    right:5vw;
+    text-align: center;
+    font-size: 1.5vh;
+    width:70vw;
+    animation: appeare 1s 1.5s both;
+
+}
+.handler{
+    top:190vh;
+    width:80vw;
+    right:5vw;
+    position:absolute;
+    overflow: hidden;  
+    height:30vw;
+    background-color: rgba(0, 255, 255, 0);
+}
+.imageD9,.imageD10,.imageD11,.imageD12,.imageD13,.imageD14{
+    position: absolute;
+    aspect-ratio: 4/3;
+    height:30vw;
+    border-radius: 2vh 2vh 2vh 2vh;
+}
+.imageD9{
+    left:0vw;
+    animation: tranformer 20s linear infinite;
+}
+.imageD10{
+    left:45vw;
+    animation: tranformer 20s linear infinite;
+}
+.imageD11{
+    left:90vw;
+    animation: tranformer 20s linear infinite;
+}
+.imageD12{
+    left:135vw;
+    animation: tranformer 20s linear infinite;
+}
+.imageD13{
+    left:180vw;
+    animation: tranformer 20s linear infinite;
+}
+.imageD14{
+    left:225vw;
+    animation: tranformer 20s linear infinite;
+}
+@keyframes tranformer{
+    from{translate: 0vw;}
+    to{translate: -180vw;}
+}
+.persontitl{
+    top:210vh;
+    font-size: 4vh;
+    width:40vw;
+    left:15vw;
+    animation: slideap 1s ease-out both;
+}
+.person{
+    top:225vh;
+    font-size: 2vh;
+    width:70vw;
+    text-align: center;
+    left:10vw;
+    animation: appeare 1s 0.5s both;
+}
+@keyframes slideap {
+    from{translate: 40vw; opacity: 0.0;}
+    to{translate: 0vw; opacity: 1.0;}
+}
+.personm1titl{
+    top:240vh;
+    font-size: 4vh;
+    width:50vw;
+    text-align: center;
+    left:0vw;
+    animation: appeare 1s 1.0s both;
+}
+.personm1{
+    line-break: strict;
+    top:248vh;
+    font-size: 1.5vh;
+    width:35vw;
+    text-align: center;
+    left:10vw;
+    animation: appeare 1s 1.0s both;
+}
+.imageD15{
+    position:absolute;
+    aspect-ratio: 3/4;
+    width:40vw;
+    right:3vw;
+    top:248vh;
+    border-radius: 2vh 2vh 2vh 2vh;
+}
+.imageD16{
+    position: absolute;
+    aspect-ratio: 4/3;
+    width:40vw;
+    right:3vw;
+    top:280vh;
+    border-radius: 2vh 2vh 2vh 2vh;
 }

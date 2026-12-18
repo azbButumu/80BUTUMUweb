@@ -171,7 +171,7 @@
     border-radius: 2vh 2vh 2vh 2vh;
 }
 .imageS1,.imageS2{
-    animation:appeare 0.4s 2.0s both;
+    animation:appeare 1.0s 2.2s both;
 }
 .next{
     font-family: 'Zen Maru Gothic' , sans-serif;
@@ -189,7 +189,7 @@
     position:absolute;
     top: 22vh;
     left:44vw;
-    animation:appeare 0.4s 2.2s both;
+    animation:appeare 1.0s 2.2s both;
 }
 .sliderp2{
     aspect-ratio: 3/4;
