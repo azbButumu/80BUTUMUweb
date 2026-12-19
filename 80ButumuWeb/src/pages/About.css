@@ -46,7 +46,8 @@
     width:90vw;
     left:5vw;
     border-radius: 20vh 20vh 20vh 20vh;
-    height: 370vh;
+    height: 450vh;
+    overflow: hidden;
 }
 .backfirst{
     top:0;
@@ -85,7 +86,7 @@
     left:-8vw;
 }
 .about{
-    height: 900vh;
+    height: 1300vh;
 }
 .hititlhidden{
     position: fixed;
@@ -280,6 +281,7 @@
     text-decoration: underline rgba(255, 239, 19, 0.7) solid 40%;
 }
 .titl3h1{
+    top:3vh;
     text-decoration: underline rgba(255, 98, 98, 0.7) solid 40%;
 }
 .text7{

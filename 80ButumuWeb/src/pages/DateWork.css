@@ -1,17 +1,18 @@
 @import url('https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+JP+N&family=Zen+Maru+Gothic&display=swap');
-.titl3,.normaldatetitl,.normaldate,.normaldate1,.normaldate2,.normaldatelast,.projecttitl,.project,.holidaytitl,.holiday,.holiday1,.persontitl,.person,.personm1titl,.personm1{
+.personm3,.personm3titl,.titl3,.normaldatetitl,.normaldate,.normaldate1,.normaldate2,.normaldatelast,.projecttitl,.project,.holidaytitl,.holiday,.holiday1,.persontitl,.person,.personm1titl,.personm1,.personm2titl,.personm2,.personm22{
     position: absolute;
     z-index:3;
     font-weight: 700;
     font-family: 'Zen Maru Gothic' , sans-serif;
-    line-height: 1.5;
+    line-height: 2;
     text-decoration-skip-ink: none;
     text-underline-offset: -20%;
+    letter-spacing: 0.4vw;
 }
-.titl3,.normaldatetitl,.normaldate,.normaldate1,.normaldate2,.normaldatelast,.project,.holidaytitl,.holiday,.holiday1,.person,.persontitl,.personm1,.personm1titl{
+.personm3,.personm3titl,.titl3,.normaldatetitl,.normaldate,.normaldate1,.normaldate2,.normaldatelast,.project,.holidaytitl,.holiday,.holiday1,.person,.persontitl,.personm1,.personm1titl,.personm2titl,.personm2,.personm22{
     text-decoration: underline rgba(255, 98, 98, 0.7) solid 40%;
 }
-.titl3,.normaldatetitl,.normaldate,.normaldate2,.project,.holidaytitl,.person,.persontitl,.personm1,.personm1titl{
+.personm3,.titl3,.normaldatetitl,.normaldate,.normaldate2,.project,.holidaytitl,.person,.persontitl,.personm1,.personm1titl{
     left:10vw;
 }
 .titl3{
@@ -19,6 +20,7 @@
     font-size: 2.5vh;
     text-align: left;
     width:80vw;
+    animation:appeare 0.4s 0.5s both;
 }
 .holidaytitl{
     top:120vh;
@@ -47,7 +49,7 @@
     text-align: center;
     width: 40vw;
     right:5vw;
-    animation:cliper 0.4s 0.5s both;
+    animation:appeare 0.4s 0.5s both;
     animation-timing-function: ease-out;
 }
 .projecttitl::after{
@@ -290,7 +292,7 @@
 }
 .personm1{
     line-break: strict;
-    top:248vh;
+    top:252vh;
     font-size: 1.5vh;
     width:35vw;
     text-align: center;
@@ -304,6 +306,7 @@
     right:3vw;
     top:248vh;
     border-radius: 2vh 2vh 2vh 2vh;
+    animation: appeare 1s 1.0s both;
 }
 .imageD16{
     position: absolute;
@@ -312,4 +315,121 @@
     right:3vw;
     top:280vh;
     border-radius: 2vh 2vh 2vh 2vh;
+    animation: appeare 1s 1.0s both;
+}
+.imageD17,.imageD18{
+    position: absolute;
+    aspect-ratio: 3/4;
+    width:40vw;
+    left:4vw;
+    top:314vh;
+    z-index:3;
+    border-radius: 2vh 2vh 2vh 2vh;
+    animation: hiddenappeare 2s both;
+}
+@keyframes hiddenappeare {
+    from{translate:0vw 0vh;filter: grayscale(80%);}
+    to{translate:1vw -1vh;filter:none;}
+}
+.imageD17hidden,.imageD18hidden{
+    position: absolute;
+    aspect-ratio: 3/4;
+    width:40vw;
+    left:3vw;
+    top:315vh;
+    z-index:2;
+    border-radius: 2vh 2vh 2vh 2vh;
+    animation: hiddenappeare1 2s both;
+}
+@keyframes hiddenappeare1 {
+    from{translate:0vw 0vh;filter: none;}
+    to{translate:-1vw 1vh;filter: grayscale(80%);}
+}
+.imageD19,.imageD20,.imageD21,.imageD22,.imageD23,.imageD24{
+    position:absolute;
+    aspect-ratio: 3/4;
+    z-index:3;
+    border-radius: 2vh 2vh 2vh 2vh;
+    animation: appeare 1s 2s both;
+}
+.imageD19{
+    width:32vw;
+    top:345vh;
+    right:6vw;
+}
+.imageD20{
+    width:15vw;
+    right:23vw;
+    top:370vh;
+}
+.imageD21{
+    width:15vw;
+    right:6vw;
+    top:370vh;
+}
+.imageD22{
+    width:25vw;
+    animation-delay: 0.6s;
+    top:390vh;
+    right:7vw;
+}
+.imageD23{
+    width:25vw;
+    animation-delay: 0.8s;
+    top:400vh;
+    right:3vw;
+}
+.imageD24{
+    width:25vw;
+    animation-delay: 1.0s;
+    top:410vh;
+    right:13vw;
+}
+.personm2,.personm22{
+    font-size: 1.5vh;
+    width:35vw;
+    text-align: center;
+    animation: appeare 1s 1.5s both;
+}
+.personm2{
+    top:315vh;
+    right:5vw;
+}
+.personm22{
+    top:348vh;
+    left:10vw;
+}
+.personm2titl{
+    right:12.5vw;
+    top:300vh;
+    font-size: 4vh;
+    text-align: right;
+    width:50vh;
+    animation:appeare 1s 2s both;
+}
+.personm3titl{
+    top:380vh;
+    left:15vw;
+    font-size:4vh;
+    text-align: left;
+    width: 50vw;
+    animation: trans 1.5s 0s both;
+    animation-timing-function: linear(
+        0.0 0%
+        0.5 25%
+        0.85 50%
+        0.95 75%
+        1.0 100%
+    );
+}
+.personm3{
+    top:390vh;
+    font-size:1.5vh;
+    text-align: center;
+    width:35vw;
+    animation:appeare 1s 0.5s both;
+}
+@keyframes trans {
+    from{translate: 50vw; opacity: 0.0;}
+    to{translate: 0vw;opacity: 1.0;}
 }

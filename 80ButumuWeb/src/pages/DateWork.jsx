@@ -3,6 +3,10 @@ import { abouttext } from '../assets/abouttext'
 import { useInView } from 'react-intersection-observer';
 import { useState } from 'react';
 export default function Datework(){
+  const [pointposition2, pointlocate2] = useState(0);
+  const pictchange = () =>{
+        pointlocate2( (pointposition2) => pointposition2 + 1)
+  } 
   const {ref:ref3 ,inView:inView3} = useInView({
       triggerOnce:true,
       rootMargin:'0% 0px -50% 0px',
@@ -11,6 +15,11 @@ export default function Datework(){
       triggerOnce:true,
       rootMargin:'0% 0px -50% 0px',
   });
+  const {ref:ref5 ,inView:inView5} = useInView({
+      triggerOnce:true,
+      rootMargin:'0% 0px -50% 0px',
+  });
+
    return(
    <div>
    <p className='titl3'>ここからは日々の、文化祭に向けての制作風景を紹介します。</p>
@@ -60,10 +69,24 @@ export default function Datework(){
    <p className='personm1'>{abouttext.personm1}</p>
    <img alt="仮画像" src = "IMG_2014.jpeg" className='imageD15'></img>
    <img alt="仮画像" src = "IMG_2014.jpeg" className='imageD16'></img>
-   <h2 className='personm2'>2.中二</h2>
-   <p>{abouttext.personm2}</p>
-   <p>{abouttext.personm22}</p>
+   <h2 className='personm2titl'>2.中二</h2>
+   <p className='personm2'>{abouttext.personm2}</p>
+   <img alt="仮画像" src = "IMG_2014.jpeg" className={pointposition2%2==0 ? 'imageD17':'imageD17hidden'} onClick={pictchange}></img>
+   <img alt="仮画像" src = "image1.jpeg" className={pointposition2%2==1 ? 'imageD18':'imageD18hidden'} onClick={pictchange}></img>
+   <p className='personm22'>{abouttext.personm22}</p>
+   <img alt="仮画像" src = "IMG_2014.jpeg" className='imageD19'></img>
+   <img alt="仮画像" src = "IMG_2014.jpeg" className='imageD20'></img>
+   <img alt="仮画像" src = "IMG_2014.jpeg" className='imageD21' ref={ref5}></img>
    </>}
+   {inView5 &&
+   <>
+   <h2 className='personm3titl'>中三/高一</h2>
+   <p className='personm3'>{abouttext.personm3}</p>
+   <img alt="仮画像" src = "IMG_2014.jpeg" className='imageD22'></img>
+   <img alt="仮画像" src = "IMG_2014.jpeg" className='imageD23'></img>
+   <img alt="仮画像" src = "IMG_2014.jpeg" className='imageD24'></img>
+   </>
+   }
    </div>
 )
 }

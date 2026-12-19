@@ -31,7 +31,7 @@ export default function Aboutrole(){
     <div className="linechart" >
         <div className='line'ref={target}>
             </div>
-            <div className="pointsummer" ></div>
+            <div className="pointsummer" ><p className='may'>五月</p></div>
             <div className={position==0 ? "pointsummer1":(position==1 ? "pointsummer1last":'')}></div>
             <div className="point2"></div>
             <div className={position==1 ? "point21":(position==2 ? "point21last":'')}></div>
